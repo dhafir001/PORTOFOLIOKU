@@ -1,0 +1,60 @@
+/* Festival cartridges */
+@media(min-aspect-ratio:6/5) and (min-width:960px){
+ .arc-library .arc-games{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .arc-library .arc-shelf{width:min(91vw,161vh,1650px)}
+ .arc-library .arc-label{font-size:clamp(18px,min(3vh,2vw),35px)}
+}
+.arc-station.picker.derby{background:radial-gradient(ellipse at top,#683484,#2f1f55 55%,#11122e)}
+.arc-station.picker.diner{background:repeating-linear-gradient(40deg,#4a1e3826 0 8px,transparent 8px 16px),radial-gradient(ellipse at top,#a84c43,#48223e 56%,#151125)}
+.festival .pick-wrap{width:min(92vw,115vh,1050px);font-size:clamp(18px,min(2.25vw,3.2vh),31px)}
+.festival .festival-hero{display:grid;grid-template-columns:42% 1fr;border:3px solid var(--tint);box-shadow:0 5px #0d0a2c;background:linear-gradient(120deg,#3a2854,#16132f);text-align:left;align-items:center}
+.festival-hero canvas{width:100%;height:clamp(115px,23vh,235px);object-fit:cover}
+.festival-hero div{min-width:0}
+.festival-hero>div{padding:.4em .95em}
+.festival-hero h3{color:var(--tint);font:inherit;font-size:1.6em;text-shadow:0 3px #180e28}
+.festival-hero p{font-size:.91em;line-height:1.08;margin-top:.38em;color:#fae6cb}
+.festival-hero small{font-size:.85em;color:#9af9e6}
+.race-stats{display:flex;gap:1em;font-size:.83em}
+.race-stats label{display:flex;flex-direction:column;gap:.15em;flex:1}
+.race-stats meter{display:block;width:100%;height:.76em}
+.race-stats meter::-webkit-meter-bar{background:#655774;border-radius:0;border:0}
+.race-stats meter::-webkit-meter-optimum-value{background:#ffd86e}
+.festival-tabs,.festival-grid{display:grid;gap:clamp(9px,1.5vh,16px);margin:clamp(14px,2.1vh,23px) 0}
+.festival-tabs,.diner .festival-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.diner .festival-tabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+.derby .festival-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.festival .festival-grid button,.festival .festival-tabs button{border-color:#8671a0;font-size:.95em;padding:.27em .12em .4em;min-width:0;background:#211837}
+.festival .festival-grid button{padding:.1em .1em .22em}
+.festival .festival-grid canvas{display:block;width:100%;height:clamp(42px,9vh,96px);object-fit:cover;margin-bottom:.1em}
+.festival.diner .festival-grid canvas{object-fit:contain;background:repeating-linear-gradient(45deg,#6b2843 0 4px,#592340 4px 8px)}
+.festival .pick-wrap button:is([aria-pressed=true],:hover){border-color:#ffedaa;background:#813b5a;color:#ffdf7c;box-shadow:0 0 0 2px var(--tint),0 6px #120921}
+.arc-station:is([data-game="16"],[data-game="17"],[data-game="18"],[data-game="19"]) .arc-actions button{min-width:clamp(65px,8vw,130px)}
+@media(max-aspect-ratio:1/1){
+ .festival .pick-wrap{width:93vw}
+ .festival .festival-hero{grid-template-columns:41% 1fr}
+ .festival-hero>div{padding:.58em}
+ .festival-hero canvas{height:100%;max-height:152px;object-fit:contain;background:#301942}
+ .festival-hero h3{font-size:1.38em}
+ .festival-hero p{font-size:.9em}
+ .derby .festival-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .diner .festival-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .festival .festival-grid canvas{height:min(15vw,8vh)}
+ .festival .festival-tabs button,.festival .festival-grid button{font-size:clamp(16px,4.35vw,24px)}
+ .festival .festival-tabs button{min-height:39px}
+ .festival .pre-fight p{font-size:.96em}
+ .arc-station:is([data-game="16"],[data-game="17"],[data-game="18"],[data-game="19"]) .arc-actions{width:94vw;max-width:560px}
+ .arc-station:is([data-game="16"],[data-game="17"],[data-game="18"],[data-game="19"]) .arc-actions button{flex:1;min-width:0;padding-inline:3px}
+}
+@media(max-height:570px) and (orientation:landscape){
+ .festival .pick-wrap:not(.arm-mode){width:94vw;grid-template-columns:31% minmax(0,1fr);gap:9px 12px}
+ .festival .festival-hero{grid-row:1/3;display:block}
+ .festival .festival-hero canvas{height:min(28vh,112px)}
+ .festival .festival-tabs,.festival .festival-grid{margin:0;gap:8px}
+ .festival .festival-grid canvas{height:min(14vh,63px)}
+ .festival .pre-fight{grid-column:1/-1}
+ .festival .festival-hero h3{font-size:1.13em}
+ .festival .festival-hero small{display:none}
+ .festival .festival-hero>div{padding:.25em}
+ .festival .festival-tabs button,.festival .festival-grid button{font-size:clamp(14px,2.1vw,18px)}
+ .arc-station:is([data-game="16"],[data-game="17"],[data-game="18"],[data-game="19"]) .arc-actions button{min-height:35px}
+}

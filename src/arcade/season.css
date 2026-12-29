@@ -1,0 +1,87 @@
+/* Four rows on desktop, larger touch targets on narrow phones. */
+.arc-library .arc-games{row-gap:clamp(12px,1.9vh,24px)}
+.arc-library .arc-banner{font-size:min(7.5vh,5.6vw,86px)}
+.arc-library .arc-illustration{height:clamp(64px,10.9vh,142px)}
+.arc-library .arc-shelf{width:min(90vw,138vh,1440px)}
+.arc-library .arc-label{font-size:clamp(19px,min(3vh,2.25vw),36px)}
+.arc-library{padding:14px 0 22px}
+.arc-library .arc-illustration canvas{object-position:center}
+.arc-station.picker{grid-template-rows:auto minmax(0,1fr)}
+.arena-scroll{align-items:flex-start}
+.fighter-tabs,.venue-list,.team-grid,.club-versus{display:grid;gap:12px}
+.fighter-tabs{grid-template-columns:1fr 1fr;margin:0 0 14px}
+.arc-station :is(.fighter-tabs,.venue-list,.team-grid,.club-versus,.pick-grid) button:where(:not([aria-pressed=true])){border-color:#685c98;min-width:0}
+.arc-station .pick-grid button{padding:.1em .12em .24em}
+.arc-station .team-caption button{font-size:.85em}
+.arc-station .team-grid button[aria-pressed=true],.arc-station .club-versus button[aria-pressed=true]{background:linear-gradient(135deg,#984965,#411e4b)}
+.fighter-tabs button[aria-pressed=true]{background:#813558;border-color:#ffae73;color:#ffebac}
+.venue-list{grid-template-columns:repeat(6,1fr);margin-top:14px;gap:9px}
+.arc-station .venue-list button{white-space:nowrap;padding:.25em .1em .41em;font-size:.83em;background:linear-gradient(var(--sky),#181638)}
+.venue-list i{display:block;margin:2px auto .38em;width:80%;height:11px;background:linear-gradient(var(--glow) 0 2px,transparent 2px 5px,var(--glow) 5px 6px,var(--rink) 6px);border-inline:3px solid #fff0ba}
+.venue-list button[aria-pressed=true],.venue-list button:hover{border-color:var(--glow);color:var(--glow);box-shadow:0 0 0 2px #100b26,0 4px var(--glow),0 0 12px var(--glow)}
+.arc-station.club-picker{background:repeating-linear-gradient(123deg,#040d221c 0 6px,transparent 6px 12px),radial-gradient(ellipse at 30% 0,#156671,#1b204d 57%,#0f102a)}
+.club-versus{position:relative;grid-template-columns:1fr 1fr;gap:1em}
+.arc-station .club-versus button{display:flex;align-items:center;justify-content:center;gap:.5em;padding:.5em;background:linear-gradient(140deg,#135765,#191535);text-align:left;font-size:1.2em}
+.club-versus button:nth-child(2){background:linear-gradient(220deg,#743654,#191535)}
+.club-versus small,.club-versus em{display:block;color:#9bfce8;font-size:.7em;line-height:1.25;font-style:normal}
+.club-versus button:nth-child(2) small{color:#ff9aab}
+.club-versus em{color:#ddd5ff;font-size:.6em}
+.club-versus b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) skew(-7deg);background:#0d102e;padding:.18em .24em;color:#ffdc6a}
+.club-badge{height:2.3em;width:2.15em;flex-shrink:0;filter:drop-shadow(0 3px #10132d)}
+.team-caption{display:flex;align-items:center;justify-content:space-between;color:#ffe597;margin:.72em 0 .5em}
+.team-caption button{font-size:.86em}
+.team-grid{grid-template-columns:repeat(5,1fr);margin-bottom:.84em}
+.arc-station .team-grid button{position:relative;display:flex;flex-direction:column;align-items:center;gap:.25em;font-size:.83em;background:linear-gradient(140deg,color-mix(in srgb,var(--kit) 30%,#242349),#181533 78%);padding:.32em .05em .43em}
+.team-grid .club-badge{height:1.8em}
+.team-grid small{position:absolute;top:4px;right:4px;color:#ffdb67;background:#111332;padding:0 3px}
+.team-grid button:is([aria-pressed=true],:hover),.club-versus button[aria-pressed=true]{border-color:#ffe597;color:#ffdc6a;box-shadow:0 0 0 2px #1b1435,0 4px #dc8348,0 0 14px #ffab3859}
+.arc-station:is([data-game="13"],[data-game="14"]) .arc-actions button{min-width:clamp(45px,6vw,95px);padding-inline:.42em}
+@media(max-aspect-ratio:1/1){
+ .arc-library{padding:74px 0 28px}
+ .arc-library .arc-shelf{width:92vw}
+ .arc-library .arc-banner{font-size:min(8.6vw,5.8vh)}
+ .arc-library .arc-games{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:17px}
+ .arc-library .arc-label{font-size:clamp(18px,5.1vw,27px);min-height:2.2em}
+ .arc-library .arc-label span{display:block;font-size:.76em;margin-top:3px}
+ .arc-library .arc-illustration{height:min(22vw,12vh)}
+ .arc-library .cartridge{scroll-margin-top:74px}
+ .team-grid{grid-template-columns:repeat(4,1fr);gap:10px 7px}
+ .arc-station .team-grid button{font-size:clamp(15px,4.25vw,23px);line-height:.98;min-height:4.1em}
+ .team-grid small{font-size:.73em;top:1px;right:1px}
+ .arc-station .club-versus button{font-size:clamp(18px,4.7vw,28px);gap:.15em;flex-direction:column;text-align:center}
+ .club-versus .club-badge{height:1.85em}
+ .club-versus em{font-size:.76em}
+ .venue-list{grid-template-columns:repeat(3,1fr)}
+ .arc-station .venue-list button{font-size:min(4vw,21px)}
+ .pick-wrap:not(.arm-mode) .pre-fight{flex-direction:column;text-align:center;gap:.6em}
+ .arc-station:is([data-game="13"],[data-game="14"]) .arc-actions{width:94vw}
+ .arc-station:is([data-game="13"],[data-game="14"]) .arc-actions button{flex:1;min-width:0;font-size:min(5.75vw,28px);padding-inline:0}
+ .arc-station:is([data-game="12"],[data-game="15"]) .arc-actions{width:min(94vw,550px);grid-template-columns:repeat(3,14%) 1fr 1fr;gap:7px}
+ .arc-station:is([data-game="12"],[data-game="15"]) .arc-actions button{padding-inline:0;min-width:0;font-size:min(5.7vw,28px)}
+}
+@media(max-height:570px) and (orientation:landscape){
+ .arc-library .arc-shelf{width:min(91vw,153vh)}
+ .arc-library .arc-illustration{height:11.5vh}
+ .arc-library .arc-label{font-size:min(2.48vw,4.8vh)}
+ .arc-library .arc-games{row-gap:11px}
+ .arc-library .arc-banner{font-size:min(5vw,8vh)}
+ .pick-wrap.clubs{display:block}
+ .fighter-tabs,.venue-list{margin:0}
+ .venue-list{grid-template-columns:repeat(3,1fr)}
+ .arc-station .venue-list button{display:flex;justify-content:center;align-items:center;gap:.3em;font-size:.94em}
+ .venue-list i{width:15%;margin:0}
+ .pick-wrap:has(.venue-list) .pre-fight{grid-column:1/-1}
+ .arc-station:is([data-game="13"],[data-game="14"]) .arc-actions button{min-height:36px}
+}
+@media(orientation:landscape) and (min-height:571px){
+ .arc-station.picker .arena-scroll{padding:12px 0 21px}
+ .pick-wrap:not(.arm-mode){font-size:clamp(17px,min(2.25vw,3.05vh),30px)}
+ .pick-wrap:not(.arm-mode) .preview-ring canvas{height:min(25vh,249px)}
+ .pick-wrap:not(.arm-mode) .pick-grid{margin:15px 0;gap:10px}
+ .pick-wrap:not(.arm-mode) .pick-grid canvas{height:min(8.6vh,90px)}
+ .arc-station .team-grid button{font-size:min(1.7vw,2.85vh,26px)}
+}
+@media(min-width:650px) and (max-aspect-ratio:1/1){
+ .arc-library .arc-games{grid-template-columns:repeat(4,minmax(0,1fr))}
+ .arc-library .arc-label{font-size:2.65vw}
+}
